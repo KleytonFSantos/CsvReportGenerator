@@ -9,7 +9,7 @@ Um pacote PHP para **ler arquivos `.csv`**, **processar dados** e **gerar relat√
 ### 1. Via Packagist (Recomendado)
 
 ```bash
-composer require meu-treinamento/csv-report-generator
+composer require kleyton-dev/csv-report-generator
 ```
 
 ### 2. Para Desenvolvimento Local
@@ -19,7 +19,7 @@ Adicione isto ao `composer.json` do seu projeto principal (ex: Laravel):
 ```php
 {
     "require": {
-        "meu-treinamento/csv-report-generator": "@dev"
+        "kleyton-dev/csv-report-generator": "@dev"
     },
     "repositories": [
         {
@@ -46,7 +46,7 @@ A classe principal √© `Kleytondev\CsvReportGenerator\ReportGenerator`. Ela possu
 
 require 'vendor/autoload.php';
 
-use MeuTreinamento\CsvReportGenerator\ReportGenerator;
+use Kleytondev\CsvReportGenerator\ReportGenerator;
 
 $meuCsv = __DIR__ . '/meus_dados.csv';
 $meuPdf = __DIR__ . '/meu_relatorio_final.pdf';
@@ -73,7 +73,7 @@ use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Foundation\Bus\Dispatchable;
 use Illuminate.Queue\InteractsWithQueue;
-use MeuTreinamento\CsvReportGenerator\ReportGenerator; // <-- Use o pacote
+use Kleytondev\CsvReportGenerator\ReportGenerator; // <-- Use o pacote
 
 class GerarRelatorioCsv implements ShouldQueue
 {
