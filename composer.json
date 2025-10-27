@@ -1,0 +1,34 @@
+{
+  "name": "kleyton-dev/csv-report-generator",
+  "description": "Um pacote de exemplo para gerar relatórios PDF a partir de arquivos CSV.",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Seu Nome",
+      "email": "seu@email.com"
+    }
+  ],
+  "require": {
+    "php": ">=8.1",
+    "phpoffice/phpspreadsheet": "^2.0",
+    "tecnickcom/tcpdf": "^6.7"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Kleytondev\\CsvReportGenerator\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Kleytondev\\CsvReportGenerator\\Tests\\": "tests/"
+    }
+  },
+  "config": {
+    "sort-packages": true
+  },
+  "minimum-stability": "stable"
+}
